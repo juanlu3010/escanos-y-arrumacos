@@ -1,0 +1,237 @@
+# cap0
+@fondo hemiciclo
+@musica comedia
+@carta Prólogo|El gran apagón
+N: Congreso de los Diputados, 23:47. Se vota si la votación anterior se puede volver a votar.
+N: Llevan nueve horas. Nadie recuerda ya de qué iba la primera. {yo} mira el reloj. {tu}, dos escaños más allá, mira a {yo} mirar el reloj.
+M: Señorías, les recuerdo que está prohibido comer pipas en el hemiciclo. Señorías. Las estoy oyendo.
+@cameo 1
+@sonido apagon
+@fondo apagon
+N: Y entonces, con el gemido de una nevera que se rinde, se va la luz.
+M: Atención. Se ha producido un apagón. Las puertas electrónicas se han cerrado. Yo funciono a pilas, así que de mí no se libran.
+M: Conforme al reglamento, cada grupo parlamentario dispone de tres minutos para culpar a los demás.
+@cameo 2
+N: Se culpan todos a la vez. Es el primer acuerdo unánime de la legislatura.
+N: A oscuras, {yo} avanza a tientas por el pasillo de la bancada. Pisa una pipa. Pisa otra. Pisa un pie.
+@abre
+@elige
+M: Informo a sus señorías de que el generador de emergencia es de 1978 y funciona con consenso.
+M: En su defecto, el manual admite «cariño sincero entre rivales». Pone aquí que nunca se ha probado.
+N: Silencio en el hemiciclo. Once pares de ojos brillan en la oscuridad y todos evitan mirarse.
+N: Bueno, todos no. {yo} y {tu} se miran un segundo de más.
+
+# cap1
+@fondo hemiciclo
+@musica comedia
+@carta Capítulo 1|Se abre la sesión
+N: En todo el Congreso solo aparece una linterna. Nueve votaciones después, se decide que la llevará quien gane un debate.
+M: Orden del día: punto único, la linterna. Punto dos, por favor, que alguien recoja las pipas.
+@cameo 1
+N: {yo} se apunta. {tu} se sienta justo al lado, tan cerca que comparten la misma vela.
+@par 1
+@abre
+@elige
+@cameo 2
+M: Comienza el debate. Se ruega a sus señorías que las pullas sean, como mínimo, ingeniosas.
+@mini
+@resultado
+N: Con la linterna o sin ella, alguien descubre un cartel: «Sala de baile: suelo con dinamos. Proyecto europeo. No preguntar».
+
+# cap2
+@fondo salon
+@musica romance
+@carta Capítulo 2|Los pasos encontrados
+N: El Salón de los Pasos Perdidos tiene baldosas que generan electricidad cuando alguien baila. Costó una fortuna y nadie lo había estrenado.
+M: Para cargar la batería se necesita una pareja que baile sin pisarse. Llevamos cuarenta años buscándola.
+@cameo 1
+N: La luna entra por los ventanales. Los demás se apartan hacia las paredes con una sincronía muy sospechosa.
+N: En el centro de la pista solo quedan {yo} y {tu}.
+@abre
+@elige
+@cameo 2
+M: Música, maestro. Bueno, la pongo yo, que soy la única que tiene pilas.
+@mini
+@resultado
+N: Las baldosas parpadean, la batería sube un tres por ciento y nadie se suelta de la mano hasta un rato después.
+
+# cap3
+@fondo cantina
+@musica canas
+@carta Capítulo 3|Se calientan las cañas
+N: Sin luz no hay neveras. En la cantina hay cuarenta litros de cerveza a punto de cometer el peor de los delitos: calentarse.
+M: Situación de emergencia nacional. Se necesita personal voluntario para servir. Repito: esto sí que es serio.
+@cameo 1
+N: {yo} se pone detrás de la barra. {tu} coge un taburete, apoya los codos y, por primera vez en toda la noche, baja la guardia.
+@abre
+@elige
+@cameo 2
+N: Un bramido sediento recorre la cantina. La bancada entera ha llegado a la barra.
+@mini
+@resultado
+N: Se brinda por todo y por todos. Al fondo del pasillo, se enciende un foco. Luego otro. La prensa ha entrado por el conducto de ventilación.
+
+# cap4
+@fondo pasillo
+@musica sigilo
+@carta Capítulo 4|Exclusiva en el pasillo
+N: Un batallón de periodistas patrulla el pasillo con focos. Buscan la foto del año: «{yo} y {tu}, juntos y sin gritarse».
+M: Se informa de que la prensa ofrece un jamón por la exclusiva. Yo no digo nada. Pero es un buen jamón.
+@cameo 1
+N: Un foco dobla la esquina. {yo} agarra a {tu} de la manga y se meten en el primer hueco que encuentran.
+@fondo armario
+@musica romance
+N: Es el armario de los abrigos perdidos. Hay sitio para una persona y media. Son dos. Las narices casi se tocan.
+@par 2
+@abre
+@elige
+@fondo pasillo
+@musica sigilo
+@cameo 2
+N: Los pasos se alejan. Es ahora o nunca: hay que cruzar el pasillo entero hasta los despachos.
+@mini
+@resultado
+N: Cierran la puerta de los despachos y respiran. Detrás de ellos, un archivador se abre solo.
+
+# cap5
+@fondo despacho
+@musica comedia
+@carta Capítulo 5|Rebelión en los despachos
+N: Tantos años de trámites han dado vida al material de oficina. Unas tijeras de recortar presupuestos chasquean en la penumbra.
+M: Atención: las tijeras, las cámaras, los sellos y los asesores grises se han declarado en rebeldía. Han presentado el formulario correcto.
+@cameo 1
+N: Las armas del Congreso son de atrezo, así que solo queda una munición: el cariño reprimido durante toda la legislatura.
+@abre
+@elige
+@cameo 2
+N: {yo} se remanga. De sus manos empiezan a salir, inexplicablemente, corazones.
+@mini
+@resultado
+N: Entre los restos hay una llave con una etiqueta: «Generador. Sótano 3. Propiedad de A. C.».
+N: Del sótano sube un ruido grave y regular. Alguien está haciendo flexiones. Muchas.
+
+# cap6
+@fondo generador
+@musica sigilo
+@carta Capítulo 6|La superilla final
+N: Sótano 3. Hace un calor extraño y huele a geranio y a magnesio de gimnasio.
+M: Yo hasta aquí llego. Se me acaba el cable. Ha sido un honor, señorías.
+@musica jefe
+@colau
+C: ...
+N: Ada Colau. Versión gigachad. Mandíbula cuadrada, calma absoluta y un bíceps con más metros que un piso de alquiler.
+C: Este sótano ahora es una superilla. No pasa nadie. Ni coches, ni leyes, ni legislaturas.
+C: Estoy muy tranquilo. Podría estar así años.
+@cameo 1
+@tu a6
+@yo jefe
+C: Me gusta tu energía. Me la voy a quedar.
+@mini
+@musica romance
+@resultado6
+C: La puerta de la calle nunca estuvo cerrada. Ponía «TIRAR». Todo el mundo empujaba.
+C: Id. Y regad algo de vez en cuando.
+N: Ada Colau levanta el generador con una mano, lo arranca con la otra y sigue haciendo flexiones con las orejas.
+@quitacolau
+N: La luz vuelve a todo el Congreso. {yo} y {tu} suben las escaleras sin decir nada, que es la forma más ruidosa de decirlo todo.
+
+# fin0
+@fondo amanecer
+@musica romance
+N: Amanece en la Carrera de San Jerónimo. Los leones de la escalinata, que lo han visto todo, fingen que no miran.
+@tu fr
+@yo yfr
+N: {tu} se acerca. {yo} también. En los libros de historia lo llamarán «acercamiento de posturas».
+@fin 0
+
+# fin1
+@fondo amanecer
+@musica comedia
+N: Amanece en la Carrera de San Jerónimo. {yo} y {tu} se sientan en la escalinata, entre los dos leones, con un café de máquina.
+@tu fa
+@yo yfa
+N: No hay beso, pero hay algo rarísimo en política: dos personas que se caen bien.
+@fin 1
+
+# fin2
+@fondo amanecer
+@musica triste
+N: Amanece en la Carrera de San Jerónimo. {tu} baja las escaleras con una calabaza bajo el brazo. Nadie sabe de dónde la ha sacado.
+@tu fc
+@yo yfc
+N: Los leones de la escalinata apartan la mirada por respeto. Uno de ellos niega con la cabeza.
+@fin 2
+
+# cameos
+0.1 = rajoy: [n] A mí la oscuridad no me asusta. La oscuridad es muy oscura, y eso ya lo sabemos todos.
+0.1 = vito: [n] ¿Quién ha apagado la luz? ¿Quién la encendió? ¿Quién paga la bombilla? ¡Una pregunta y me voy!
+0.1 = montero: [e] Que nadie se separe. Y al que empuje, lo siento yo de un empujón.
+0.1 = rufian: [n] Nueve horas de votación. He visto telenovelas turcas con menos relleno.
+0.2 = ayuso: [e] Esto en mi barrio no pasa. En mi barrio, si se va la luz, se sacan las mesas a la calle.
+0.2 = sanchez: [n] No es un apagón. Es una reflexión energética de cinco días.
+0.2 = feijoo: [s] Yo diría que está oscuro. O no. Depende de con qué se compare.
+0.2 = abascal: [e] ¡Que nadie se mueva! ...¿De quién es esta mano que me coge? No la sueltes.
+1.1 = alvise: [n] Tengo un audio de la linterna. La linterna sabe cosas. A las 22:00 lo cuento.
+1.1 = netanyahu: [n] He traído una cartulina con un dibujo de la linterna. Nadie me la había pedido. Aun así, la enseño.
+1.1 = ayuso: [c] Yo la linterna no la necesito. Brillo de serie.
+1.1 = iglesias: [n] La linterna no es de quien la lleva: es del pueblo que tropieza. Tengo cuarenta minutos sobre esto.
+1.2 = rufian: [c] ¿Un debate sin gritos? Pues yo me he traído una impresora para nada.
+1.2 = rajoy: [n] Lo importante de un debate es debatir. Lo otro ya sería otra cosa.
+1.2 = sanchez: [c] Tranquilos, sé perder. No me ha pasado nunca, pero lo tengo ensayado.
+1.2 = vito: [n] ¿Vas a ganar? ¿Vas a perder? ¿Me lo dices en exclusiva?
+2.1 = abascal: [s] Yo no bailo. Bueno, el pasodoble. Y la sevillana. Y una coreografía que me sé. Pero no bailo.
+2.1 = montero: [c] Yo bailo con pesas. Es más honesto.
+2.1 = feijoo: [s] ¿Bailar, yo? Depende. ¿La muiñeira cuenta? La muiñeira siempre cuenta.
+2.1 = netanyahu: [n] He estudiado este salón. Hay once salidas y un solo sitio bueno para que te miren.
+2.2 = vito: [c] ¡Que se cojan de la mano! ¿Os vais a coger de la mano? ¿Es la izquierda o la derecha?
+2.2 = ayuso: [c] Mucho mirarse y poca pista. ¡Venga, que esto no se vota!
+2.2 = iglesias: [t] Bailar es lo más político que hay. Lo digo yo, que siempre bailo solo en la asamblea.
+2.2 = alvise: [n] Lo estoy grabando. Para mí. Es bonito.
+3.1 = rajoy: [n] Una caña es una caña. Y dos cañas ya son, efectivamente, más cañas.
+3.1 = sanchez: [n] Propongo una mesa de diálogo. Con mantel. Y aceitunas sin hueso.
+3.1 = abascal: [e] ¡Una caña de verdad, sin espuma de colores! ...Vale, la clara con sombrillita es mía.
+3.1 = rufian: [c] El único sitio de esta casa donde lo que se pide, llega.
+3.2 = montero: [c] Aquí se reparte por igual. El que se cuele friega los vasos.
+3.2 = feijoo: [n] Yo quiero una caña. O un café. Pónmelos y ya voy viendo.
+3.2 = netanyahu: [n] Mi pedido viene en una cartulina. La línea roja marca hasta dónde quiero la espuma.
+3.2 = alvise: [t] ¿Y si el camarero también es del sistema? Bueno. Ponme otra.
+4.1 = vito: [e] ¡Eh, que yo también soy prensa! ¿Por qué a mí no me han dado foco?
+4.1 = ayuso: [c] Que vengan. Salgo guapísima de noche.
+4.1 = iglesias: [n] El foco también es un relato. Este, además, da un calor tremendo.
+4.1 = sanchez: [c] Yo los distraigo. Llevo toda la vida ensayando este perfil.
+4.2 = rufian: [n] He dejado la impresora en mitad del pasillo. Están posando con ella.
+4.2 = rajoy: [n] Yo caminaría deprisa. Es lo que hago cuando no sé adónde voy, y siempre llego.
+4.2 = montero: [n] Yo os cubro. Tengo la espalda más ancha que esa puerta.
+4.2 = abascal: [n] A cubierto. Os guardo la retaguardia. Y si alguien pregunta, yo no me he emocionado.
+5.1 = feijoo: [t] He intentado negociar con el sello. Me ha puesto «DENEGADO» en la frente.
+5.1 = iglesias: [e] ¡Las tijeras no nacen, se afilan! ¡Resistid! ¡Yo coordino desde aquí atrás!
+5.1 = netanyahu: [n] Mi plan tenía once fases. Las tijeras se han comido la cartulina en la fase uno.
+5.1 = alvise: [e] ¡Lo sabía! ¡Las grapadoras lo sabían! ¡Todos lo sabían menos nosotros!
+5.2 = ayuso: [e] ¡Que alguien me aguante la caña!
+5.2 = vito: [n] Señor sello, una pregunta: ¿por qué está usted tan plano?
+5.2 = sanchez: [n] No os rindáis. Yo no me he rendido ni cuando tocaba.
+5.2 = rufian: [c] Un asesor gris viene hacia aquí. O es una pared. Cuesta distinguirlos.
+6.1 = montero: [s] Vaya brazos. Lo digo con respeto deportivo.
+6.1 = abascal: [s] Yo podría con él. Mañana. Hoy llevo el lazo nuevo.
+6.1 = rajoy: [n] Es un señor muy grande. Y cuando un señor es grande, es que no es pequeño.
+6.1 = feijoo: [s] ¿Nos rendimos? Depende. Pero yo diría que sí.
+
+# debate
+Su programa tiene más agujeros que un queso. | Es para que respire. El suyo lleva años cerrado y ya huele. | Yo el queso lo prefiero en lonchas. | ¡Los agujeros los puso el gobierno anterior!
+¡Usted ha cambiado de opinión siete veces hoy! | Ocho. Acabo de cambiar otra vez, y ahora opino que usted exagera. | Los martes siempre refresca. | Mi opinión está de baja.
+¡Habla usted y se duerme hasta el reloj! | Normal: es el único momento en que usted deja de interrumpirle. | El reloj es suizo. | Son las doce y pico.
+Sus promesas se las lleva el viento. | Por eso he puesto molinos: algo había que sacar de tanto aire. | Yo soy más de paraguas. | El viento no vota en esta provincia.
+¡No tiene usted vergüenza! | La tenía, pero se la presté a su grupo y no la han devuelto. | ¿La vergüenza lleva IVA? | Mi prima sí que tiene.
+Lo suyo es un circo. | Pues para ser un circo, es usted quien ha venido con los zapatos grandes. | De pequeño quise ser trapecista. | El circo ya no tiene leones.
+Está usted más solo que la una. | A la una estamos los dos aquí. Yo a eso lo llamo una cita. | La una es una hora preciosa. | Yo como a las tres.
+¡Su discurso no hay quien lo entienda! | Se lo hago con dibujos, pero va a tener que dejarme sus ceras. | Es que tengo el gato resfriado. | Lo mandé por fax.
+¡Usted solo busca salir en la foto! | Y usted siempre sale detrás, haciendo cuernos. | Yo salgo mejor de perfil bajo. | La cámara no tenía carrete.
+Tiene usted la cara de cemento. | Gracias: por eso es lo único que se ha construido a tiempo. | El cemento está carísimo. | Yo uso crema de noche.
+¡Ha venido usted sin prepararse! | Y aun así le voy ganando. Imagínese si llego a desayunar. | El desayuno es a las ocho. | He traído un paraguas, por si acaso.
+Lo suyo es marear la perdiz. | La perdiz está bien. La que se ha mareado es su señoría. | A mí la perdiz me gusta escabechada. | Las aves no declaran.
+¡Todo lo que dice es mentira! | Entonces, cuando digo que está usted estupendo, ¿qué hacemos? | La verdad está en el cajón de abajo. | Yo mentir, miento poco y mal.
+Es usted un dinosaurio de la política. | Y usted sería el meteorito, si acertara alguna vez. | Los dinosaurios eran muy grandes. | Tengo un póster del Jurásico.
+¡Váyase a su casa! | Encantado, pero se ha ido la luz y las puertas están cerradas. ¿Se viene? | Mi casa tiene dos balcones. | Yo me fui ayer.
+Le falta a usted calle. | Calle me sobra. Lo que me falta es que usted me deje cruzarla. | La calle está en obras. | Yo vivo en una plaza.
+¡Usted no escucha a nadie! | Perdone, ¿decía algo? No, en serio: siga, que me gusta su voz. | He perdido un pendiente. | El oído derecho lo tengo de vacaciones.
+Sus cuentas no cuadran ni con calzador. | Las mías cuadran. Es su calculadora la que está en funciones. | Yo calzo un cuarenta y dos. | Las cuentas son de mi abuela.

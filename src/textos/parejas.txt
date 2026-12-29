@@ -1,0 +1,365 @@
+# sanchez+feijoo
+1 sanchez: [c] Llevamos años sentados frente a frente, Alberto. ¿Nunca te preguntaste por qué te miraba tanto?
+1 feijoo: [s] Yo pensaba que mirabas el reloj. Lo tengo detrás. Bueno, depende de la silla.
+1 sanchez: [c] No hay ningún reloj detrás de ti.
+2 feijoo: [s] Si salgo a tu lado en la foto, mañana mi grupo me mira raro. Bueno, más raro.
+2 sanchez: [c] Pues que miren. Somos la gran coalición que nadie se atrevió a pedir.
+
+# sanchez+iglesias
+1 iglesias: [n] Aún guardo el abrazo de aquel acuerdo, Pedro. Lo tengo clasificado: «afecto con reservas».
+1 sanchez: [c] Dije que contigo no dormiría tranquilo. Nunca aclaré por qué.
+2 iglesias: [s] Un armario es más pequeño que un consejo de ministros. Y más sincero.
+2 sanchez: [s] Y aquí nadie filtra nada. Quédate un rato más, Pablo.
+
+# sanchez+ayuso
+1 ayuso: [c] Pedro, tú y yo no nos soportamos. Se nos nota tanto que ya parece otra cosa.
+1 sanchez: [c] Isabel, llevas el nombre de tu fruta en la camiseta y mi nombre en todas las ruedas de prensa.
+2 sanchez: [s] Reconócelo: sin mí te aburrirías.
+2 ayuso: [s] Muchísimo. Pero como lo cuentes, cierro la terraza contigo dentro.
+
+# feijoo+iglesias
+1 iglesias: [e] Tú y yo representamos dos modelos antagónicos de país, Alberto.
+1 feijoo: [s] Ya. Pero has traído dos cafés. Uno es para mí, ¿no? Depende, me imagino.
+1 iglesias: [s] ...Es para ti. Con leche. No lo conviertas en un relato.
+2 feijoo: [s] Tu coleta me hace cosquillas en la nariz. No me quejo. Lo informo.
+2 iglesias: [s] Puedo recogérmela. ¿No? Vale. La dejo.
+
+# feijoo+ayuso
+1 ayuso: [c] Alberto, somos del mismo equipo y aún no me has aceptado una caña. ¿Miedo?
+1 feijoo: [s] Prudencia. La última vez dije «una» y amanecí cantando en una terraza que ya no existe.
+2 ayuso: [s] Estás temblando, oso. Ven, que esta chupa abriga a dos.
+2 feijoo: [s] No tiemblo de frío. Lo digo con rotundidad. Bueno, muy bajito.
+
+# iglesias+ayuso
+1 iglesias: [e] Isabel, tú eres mi contradicción principal.
+1 ayuso: [c] Y tú, mi cliente más pesado. Tres horas con el mismo café y sin dejar de mirarme.
+1 iglesias: [s] Era un café de reflexión. Tomaba notas. Sobre tu risa.
+2 ayuso: [c] Quién me iba a decir a mí que acabaría en un armario contigo, coletas.
+2 iglesias: [s] La historia es irónica, Isabel. Y huele muy bien, por cierto.
+
+# sanchez+abascal
+1 abascal: [e] ¡Sánchez! ¡Entre tú y yo hay un muro!
+1 sanchez: [c] Un muro bajito, Santiago. Te veo el lazo perfectamente. Es precioso.
+1 abascal: [s] ...Es de raso.
+2 abascal: [s] Como digas que te he agarrado la mano, lo niego en tres platós.
+2 sanchez: [c] No lo diré. Pero tampoco me has soltado, valiente.
+
+# sanchez+alvise
+1 alvise: [n] Tengo una carpeta con tu nombre, Sánchez. Pesa tres gigas.
+1 sanchez: [c] ¿Tres gigas de fotos mías? Alvise, eso no es una investigación. Es un club de fans.
+2 alvise: [s] De cerca no pareces una conspiración. Pareces cansado. Y hueles bien.
+2 sanchez: [s] Guárdame el secreto. El segundo. El primero publícalo.
+
+# sanchez+vito
+1 vito: [n] ¡Señor Sánchez! ¿Por qué no contesta nunca a mis preguntas?
+1 sanchez: [c] Porque si te contesto, te vas. Y me divierte verte correr detrás.
+1 vito: [s] ¿Eso... es una declaración? ¿Es on the record?
+2 vito: [s] Llevo años persiguiéndote por los pasillos. ¿Y ahora qué hago, si ya te tengo aquí?
+2 sanchez: [s] Podrías empezar por bajar el micro. Se me clava en la solapa.
+
+# sanchez+rufian
+1 rufian: [c] Pedro, te he apoyado tantas veces que ya me duele el hombro.
+1 sanchez: [c] Y cada vez me has cobrado un poco más, Gabriel. A mí eso me parece romántico.
+2 rufian: [n] Este armario es como tus promesas: estrecho y con sorpresa al fondo.
+2 sanchez: [s] Y, sin embargo, vuelves. Siempre vuelves.
+2 rufian: [s] ...Calla, guapo.
+
+# sanchez+netanyahu
+1 netanyahu: [n] Vine a una reunión, me equivoqué de puerta y llevo aquí nueve horas de votación.
+1 sanchez: [c] Nadie se queda nueve horas por error. Se queda por las vistas. Estoy de perfil, por cierto.
+2 netanyahu: [n] Nuestros intérpretes tardarían una semana en traducir este silencio.
+2 sanchez: [s] No hace falta intérprete. Yo hablo cuatro idiomas y ahora mismo no me sale ninguno.
+
+# sanchez+rajoy
+1 rajoy: [n] A usted ya lo conozco. Me quitó una silla. Era una silla muy silla.
+1 sanchez: [s] Fue una moción, Mariano. Nunca te pregunté si te había dolido.
+1 rajoy: [n] Yo estaba cenando. Pero se agradece.
+2 rajoy: [s] Una silla la puede ocupar cualquiera. Un armario, solo dos que quieran.
+2 sanchez: [s] Es la frase más redonda que te he oído. Y la que más se entiende.
+
+# sanchez+montero
+1 montero: [n] Fuimos compañeros de Gobierno y nunca me dejaste terminar un café, Pedro.
+1 sanchez: [t] Lo sé, Irene. Te debo un café y media docena de disculpas.
+1 montero: [c] Empieza por el café. Las disculpas las quiero largas.
+2 montero: [s] Si se abre la puerta, te cojo en brazos y salgo corriendo. Con traje y todo.
+2 sanchez: [s] Llevo toda la vida esperando que alguien me rescate a mí. Que no se arrugue la falda.
+
+# feijoo+abascal
+1 abascal: [e] ¡Alberto! ¿Estás conmigo o contra mí?
+1 feijoo: [s] Al lado. Estoy al lado, Santiago. Es que solo quedaba este sitio. Y me gusta.
+1 abascal: [s] Ah. Vale. Al lado está bien.
+2 feijoo: [s] Se me ha enredado el jersey en tu cuerno. Si tiramos, nos quedamos sin invierno.
+2 abascal: [s] Pues no tires. Así estamos bien. Unidos por la lana.
+
+# feijoo+alvise
+1 alvise: [n] Feijóo. Sé lo que hiciste el último verano.
+1 feijoo: [s] Fui a la playa. Con camiseta. Me quemé un poco. ¿Eso cómo lo sabes?
+1 alvise: [s] ...Tenías crema en la nariz. Era tierno. Lo borré.
+2 feijoo: [s] ¿Estás grabando? Porque si grabas, meto barriga. Y si no, también.
+2 alvise: [s] No grabo. Y no metas nada. Estás bien así, oso.
+
+# feijoo+vito
+1 vito: [n] ¿Sí o no? ¡Señor Feijóo! ¿Sí o no?
+1 feijoo: [s] Depende. ¿Cuál era la pregunta?
+1 vito: [s] ¡No lo sé! ¡Se me ha olvidado mirándole las gafas!
+2 vito: [s] ¿Le late el corazón o es el mío? ¿Lo contrastamos?
+2 feijoo: [s] Yo diría que son los dos. Lo digo con datos. Los tengo aquí, en el pecho.
+
+# feijoo+rufian
+1 rufian: [c] Alberto, eres como un domingo por la tarde: tranquilo, gris y no sé por qué me quedo.
+1 feijoo: [s] Los domingos están muy bien. Se hace sofá. ¿Tú haces sofá?
+1 rufian: [s] ...Con la manta adecuada, sí.
+2 rufian: [n] Tienes una pelusa en el jersey. No te la voy a quitar. Vale, te la quito.
+2 feijoo: [s] Gracias. Tengo más. En la otra manga. Por si quieres seguir.
+
+# feijoo+netanyahu
+1 netanyahu: [n] Señor Feijóo, he preparado un gráfico sobre usted. Es una línea muy recta.
+1 feijoo: [s] ¡Qué bonita! ¿Me la puedo quedar? La pongo en la nevera.
+1 netanyahu: [s] Nadie había puesto nada mío en una nevera.
+2 feijoo: [s] Si tiene frío, el jersey es de lana gallega. Da para dos melenas.
+2 netanyahu: [s] Acepto. En calidad de préstamo. Prorrogable.
+
+# feijoo+rajoy
+1 rajoy: [n] Alberto, somos de la misma tierra. Y la tierra, cuando es la misma, no es otra.
+1 feijoo: [s] Eso me decías siempre, Mariano. Y yo siempre decía que dependía. De ti.
+2 rajoy: [n] Dos gallegos en un armario. No sabemos si entramos o si salimos.
+2 feijoo: [s] Pues por mí, ni una cosa ni la otra. Aquí se está de maravilla.
+
+# feijoo+montero
+1 montero: [n] Alberto, siéntate recto. Que con esa espalda vas a acabar en un fisio.
+1 feijoo: [s] ¿Así? ¿O más? Es que si me lo dices tú, me pongo recto en seguida.
+1 montero: [c] Mira qué bien. Un oso con postura.
+2 feijoo: [s] Tienes el brazo más ancho que mi agenda. Lo digo con admiración moderada.
+2 montero: [s] Pues apóyate, tonto. Que para eso lo entreno.
+
+# abascal+alvise
+1 alvise: [n] Hay quien dice que somos rivales, Santi. Yo digo que hay quien pone el micro donde no debe.
+1 abascal: [e] ¡Tú y yo no tenemos nada en común! ...¿Esa sudadera es tan suave como parece?
+1 alvise: [c] Más. Toca. No lo publico.
+2 abascal: [s] Aparta esa cola. O no. Abriga. Es una cola muy patriota.
+2 alvise: [s] Te he visto sonreír. Tranquilo, no lo tengo en alta definición.
+
+# abascal+iglesias
+1 iglesias: [e] ¡Abascal! ¡Entre tu barba y mi coleta se decide el siglo!
+1 abascal: [e] ¡Mi barba no negocia! ...¿Qué champú usas?
+1 iglesias: [s] De romero. Sin sulfatos. Te apunto el nombre.
+2 iglesias: [c] El adversario, a dos centímetros. Gramsci no escribió nada sobre esto. Lo he buscado.
+2 abascal: [s] ¡Ni falta que hace! Tú... tú quédate callado y cerca. Es una tregua. Con pelo.
+
+# abascal+vito
+1 vito: [n] ¡Don Santiago! ¿El lazo es nuevo? ¿Quién se lo ata? ¿Se lo puedo atar yo?
+1 abascal: [s] ¡Son demasiadas preguntas! La tercera... la tercera, sí.
+2 vito: [s] ¿Por qué se ha puesto tan rojo? ¿Lo puede cuantificar? ¿Del uno al diez?
+2 abascal: [s] ¡Once! ¿Contento? ¡Once!
+
+# abascal+rufian
+1 rufian: [c] Santi, llevas más lazo que una caja de bombones. Me dan ganas de regalarte a mi madre.
+1 abascal: [e] ¡Yo no soy un regalo! ...¿Y a tu madre le gustan los toros?
+2 rufian: [n] Para ser tan bravo, tiemblas como un flan en un AVE.
+2 abascal: [s] Es que me miras con esos ojos amarillos. ¡Apaga los faros, hombre! No. Déjalos.
+
+# abascal+netanyahu
+1 netanyahu: [n] Señor Abascal, su apretón de manos ha durado cuarenta segundos.
+1 abascal: [s] ¡Es que soy de manos firmes! ...¿Ya cuarenta? Se me han hecho cortos.
+2 netanyahu: [n] Su cuerno está invadiendo mi melena. Propongo no hacer nada al respecto.
+2 abascal: [s] Secundo la propuesta. Con firmeza. Y con el cuello un poco torcido.
+
+# abascal+rajoy
+1 rajoy: [n] Tú empezaste conmigo, Santiago. Y te fuiste. Y el que se va, no está.
+1 abascal: [t] Ya. Es que nunca me decías si lo hacía bien.
+1 rajoy: [s] Pues bien. Lo hacías bien. Y si no te lo dije, es que no te lo dije.
+2 abascal: [s] ¿Llevas lazo tú también? ¿En la cabeza? Te queda... recio.
+2 rajoy: [s] Dos lazos son dos lazos. Y juntos hacen un paquete.
+
+# abascal+montero
+1 montero: [c] Abascal, te echo un pulso. Si gano, me dices una cosa bonita.
+1 abascal: [e] ¡Ja! ¡Prepárate a perder! ...¡Ay! ¡Ay, ay! ¡Tienes los ojos muy bonitos! ¡Suelta!
+2 abascal: [s] Que quede claro que me sujetas tú porque yo te dejo.
+2 montero: [c] Clarísimo, torito. Respira, que se te va a desatar el lazo.
+
+# abascal+ayuso
+1 ayuso: [c] Santi, menos sacar pecho y más sacar cartera. Hoy pagas tú.
+1 abascal: [s] ¡Yo por ti pago la barra entera! Digo... la parte que me toca. A escote. Como los valientes.
+2 ayuso: [c] ¿Ese latido es tuyo o han sacado un tambor de Semana Santa?
+2 abascal: [s] Es... es una procesión. Va por dentro. Tú no la mires.
+
+# alvise+iglesias
+1 iglesias: [n] Tú eres el síntoma, Alvise. Yo escribí el prospecto.
+1 alvise: [n] Lo leí. Subrayé la página cuarenta. Decías «quiéreme». Estaba entre líneas.
+1 iglesias: [s] ...Nadie llega a la página cuarenta.
+2 alvise: [s] ¿Tú también hablas solo por la noche, delante de una cámara?
+2 iglesias: [s] Cada noche. Podríamos hablar a la vez. O, mira, callar a la vez.
+
+# alvise+vito
+1 vito: [n] ¿Quién es tu fuente? ¿La conozco? ¿Soy yo?
+1 alvise: [c] Eres tú, Vito. Siempre fuiste tú. Me cuentas las cosas gritando desde la acera.
+2 vito: [s] ¿Quién graba a quién aquí dentro? ¿Lo echamos a suertes?
+2 alvise: [s] Que no grabe nadie. Por una vez, seamos los únicos que lo sepan.
+
+# alvise+rufian
+1 rufian: [c] Alvise, cada vez que dices «bombazo» muere un diccionario.
+1 alvise: [n] Y cada vez que tú sacas una pulla, sube mi audiencia. Llevo la cuenta. Me sé tus mejores cien.
+1 rufian: [s] ¿Cien? Ni mi madre pasa de cuarenta.
+2 alvise: [s] Tus ojos brillan en la oscuridad. Eso no lo tenía en ninguna carpeta.
+2 rufian: [s] Pues abre una carpeta nueva. Y no la compartas.
+
+# alvise+netanyahu
+1 netanyahu: [n] Usted tiene un móvil. Yo tengo cartulinas. Seamos francos: ambos exageramos los titulares.
+1 alvise: [c] ¿Me dejaría firmar una cartulina? En la esquina. Pequeñito. Con un corazón.
+2 alvise: [n] ¿Está usted aquí de incógnito? Pestañee dos veces si es que sí.
+2 netanyahu: [s] He pestañeado porque me ha hecho cosquillas su flequillo. Que conste en su informe.
+
+# alvise+rajoy
+1 alvise: [n] Rajoy. Dígame la verdad. ¿Qué quiso decir con lo de la taza?
+1 rajoy: [n] Que una taza es una taza. No hay más. Le vi buscarle tres pies y me dio ternura.
+1 alvise: [s] Siete años investigando. Siete. Y era una taza.
+2 rajoy: [s] Usted busca secretos. Yo tengo uno: me gusta estar aquí. Ya no es secreto.
+2 alvise: [s] Es la mejor filtración de mi carrera. Y no la voy a contar.
+
+# alvise+montero
+1 montero: [n] Alvise, levanta la cara de la pantalla. Te estás quedando sin cuello.
+1 alvise: [s] Es que en la pantalla nadie me mira así. Como si fuera a cargarme en brazos.
+1 montero: [c] Es que lo estoy valorando.
+2 alvise: [n] Tengo que decirte algo muy grave. Me siento seguro. Es la primera vez. No sé a quién denunciarlo.
+2 montero: [s] Quédate ahí y no lo denuncies. Solo respira.
+
+# alvise+ayuso
+1 ayuso: [c] Tú, el de la sudadera. Mucho misterio y luego pides la caña sin espuma.
+1 alvise: [n] La espuma oculta el fondo. Yo quiero ver el fondo. Y a ti detrás.
+2 ayuso: [s] Vaya calorcito da esa sudadera. ¿Cabemos los dos?
+2 alvise: [s] Es talla gigante. La compré pensando en una coalición.
+
+# iglesias+vito
+1 iglesias: [e] ¿Tú otra vez? ¡Me seguiste hasta la panadería!
+1 vito: [s] ¿Qué pan compró? ¿Integral? ¿Me trajo uno?
+1 iglesias: [s] ...Te compré una napolitana. Se la comió un becario.
+2 vito: [s] ¿Le puedo preguntar por la coleta? ¿Es suave? ¿Puedo comprobarlo?
+2 iglesias: [s] Una vez. Con respeto. Y sin micrófono.
+
+# iglesias+rufian
+1 rufian: [c] Pablo, tu última intervención duró tanto que mi impresora se jubiló.
+1 iglesias: [c] Y tú contestaste con seis palabras, Gabriel. Las tengo enmarcadas.
+2 iglesias: [s] Contigo me pasa una cosa terrible: me dan ganas de ser breve.
+2 rufian: [s] Uau. Eso, viniendo de ti, es pedirme matrimonio.
+
+# iglesias+netanyahu
+1 iglesias: [e] Usted y yo no estaríamos de acuerdo ni en la hora.
+1 netanyahu: [n] Las 23:58. Lo tengo en la cartulina. ¿Ve? Ya hemos firmado algo.
+1 iglesias: [s] Maldita sea. Es una cartulina muy bien rotulada.
+2 netanyahu: [n] Su discurso dura cuarenta minutos. Mi paciencia, doce. Y llevo aquí trece, por gusto.
+2 iglesias: [s] Eso es lo más dialéctico que me han dicho jamás.
+
+# iglesias+rajoy
+1 iglesias: [n] Mariano, yo quería derrocarte. Tenía el PowerPoint.
+1 rajoy: [n] Lo vi. Tenía muchas flechas. A mí las flechas me gustan. Van hacia un sitio.
+1 iglesias: [s] ...¿Lo viste entero? ¿Con las notas?
+2 rajoy: [s] Tiene usted un pelo muy largo. Y lo largo, si se corta, es corto.
+2 iglesias: [s] No sé si es una amenaza o un haiku. Quédate, por favor.
+
+# iglesias+montero
+1 montero: [n] Pablo, te conozco todos los discursos. Ahora viene la pausa dramática.
+1 iglesias: [c] ... || [s] ¿Cómo lo haces?
+1 montero: [c] Compañero, porque después de la pausa siempre me miras a mí.
+2 iglesias: [s] Contigo nunca he sabido si soy el orador o el público.
+2 montero: [s] Hoy, público. Siéntate, calla y déjate cuidar un rato.
+
+# vito+rufian
+1 vito: [n] ¡Rufián! ¿Le molesto? ¿Mucho? ¿Poco? ¿Lo suficiente?
+1 rufian: [c] Lo justo. Si un día no apareces, pregunto por ti. Que no salga de aquí.
+1 vito: [s] ¡No sale! ¿Puede salir un poco?
+2 rufian: [n] Pregúntame algo. Va. Una. La que quieras. Y contesto en serio.
+2 vito: [s] ... || [s] ¡No me pueden pasar estas cosas sin avisar!
+
+# vito+netanyahu
+1 vito: [n] ¿Señor Netanyahu? ¿Qué hace aquí? ¿Se ha perdido? ¿Le hago de guía?
+1 netanyahu: [n] No me pierdo. Exploro rutas alternativas. Y sí. Hágame de guía.
+2 vito: [s] ¿La melena es natural? ¿Cuántos cepillos gasta? ¿Puedo ver uno?
+2 netanyahu: [s] Es información clasificada. Tres. Son tres cepillos. No me mire así, que se lo cuento todo.
+
+# vito+rajoy
+1 vito: [n] Señor Rajoy, ¿me puede contestar con un sí o con un no?
+1 rajoy: [n] Puedo. Y poder, puedo. Otra cosa es que la respuesta sea la que es.
+1 vito: [s] ¡Me encanta! ¡No entiendo nada! ¡Siga!
+2 rajoy: [s] Usted corre mucho y yo ando deprisa. Al final llegamos a la vez. Mire dónde.
+2 vito: [s] ¿A un armario? ¿A usted? ¿Las dos cosas?
+
+# vito+montero
+1 vito: [n] ¡Montero! ¿Por qué me levanta del suelo cada vez que le pregunto algo?
+1 montero: [c] Porque así te callas tres segundos. Y porque pesas como una mochila mona.
+1 vito: [s] ¿Mona? ¿Ha dicho mona? ¿Se refiere a mí o a la mochila?
+2 montero: [n] Tienes el corazón a mil. Pon la mano aquí. Copia el mío.
+2 vito: [s] ... || [s] ¿Lo hago bien? ¿Vamos a la vez?
+
+# vito+ayuso
+1 ayuso: [c] Hurón, cierra el pico y abre la boca, que te pongo una aceituna.
+1 vito: [s] ¿Con hueso o sin...? ¡Mmf! ¡Eftá muy buena!
+2 vito: [s] ¿Por qué siempre me contesta usted a mí? ¿Soy especial? ¿Mucho?
+2 ayuso: [s] Porque eres el único que se queda a escuchar la respuesta. Más o menos.
+
+# rufian+netanyahu
+1 rufian: [n] ¿Y tú qué pintas aquí, melenas? ¿También te debe algo este Congreso?
+1 netanyahu: [n] Una silla cómoda y una respuesta sin ironía. Veo que no hay ninguna de las dos.
+1 rufian: [c] La silla te la busco.
+2 netanyahu: [n] Llevo doce minutos esperando su próxima pulla. Con cierta impaciencia.
+2 rufian: [s] Se me ha olvidado. Es que de cerca tienes cara de persona. Qué faena.
+
+# rufian+rajoy
+1 rufian: [c] Mariano, te echo de menos. Contigo los chistes venían ya hechos.
+1 rajoy: [n] Y yo a usted. Me hacía mucha gracia. A la semana, pero me hacía.
+2 rajoy: [s] Usted muerde, pero no aprieta. Y el que no aprieta, abraza. Poco, pero abraza.
+2 rufian: [s] Tú de tonto no tienes un pelo, ¿eh, perro viejo?
+
+# rufian+montero
+1 montero: [n] Gabriel, mucha pulla, pero cuando se fue la luz me cogiste del brazo.
+1 rufian: [s] Buscaba la pared. Era lo más parecido.
+1 montero: [c] Llevas veinte minutos agarrado a la pared.
+2 rufian: [n] No necesito que me protejas. Dicho esto, no bajes los brazos.
+2 montero: [s] No los bajo. Y tú deja de hacerte el duro, que te noto ronronear.
+
+# rufian+ayuso
+1 rufian: [c] Isabel, tú y yo solo coincidimos en una cosa: nos encanta oírnos discutir.
+1 ayuso: [c] Pues ven a mi terraza, Gabriel. Te insulto con vistas.
+2 ayuso: [s] Que sepas que en Madrid llevas ya más de dieciocho meses. Yo los he contado.
+2 rufian: [s] ¿Los has contado tú? Vaya. Y yo que pensaba que no me echaba cuentas nadie.
+
+# netanyahu+rajoy
+1 netanyahu: [n] Señor Rajoy, ¿cuál es su estrategia para esta noche?
+1 rajoy: [n] Que pase. La noche, si la deja uno, pasa. Y luego es de día.
+1 netanyahu: [s] Es brillante. Es devastadoramente simple. Enséñeme más.
+2 rajoy: [s] Usted lo tiene todo calculado y yo no calculo nada. Y mire: estamos en el mismo sitio.
+2 netanyahu: [s] Es estadísticamente imposible. Y, sin embargo, es agradable.
+
+# netanyahu+montero
+1 montero: [n] Tú piensas demasiado, melenas. Se te ve la arruga desde el gallinero.
+1 netanyahu: [n] La arruga sostiene todo el sistema. Si la relajo, no sé qué pasa.
+1 montero: [c] Pues vamos a averiguarlo. Ven, que tengo mano para los nudos.
+2 netanyahu: [s] Me ha rodeado por ambos flancos. Es una maniobra impecable.
+2 montero: [s] Se llama abrazo. Te lo dibujo en la cartulina, si quieres.
+
+# netanyahu+ayuso
+1 ayuso: [c] Tú, el de los dibujitos. Guarda la cartulina y coge una caña.
+1 netanyahu: [n] Mi línea roja son dos cañas. La he traído dibujada.
+1 ayuso: [c] Pues me das el rotulador, que te la subo a cuatro.
+2 netanyahu: [s] A esta distancia, su plan y el mío son el mismo plan.
+2 ayuso: [s] Yo no tengo plan, león. Yo tengo ganas. Es mucho más rápido.
+
+# rajoy+montero
+1 montero: [n] Mariano, enderézate, que andas como si te persiguiera un presupuesto.
+1 rajoy: [n] Es que ando deprisa. Y el que anda deprisa llega antes, menos cuando llega tarde.
+1 montero: [c] Eres rarísimo. Me caes bien. Ven a entrenar conmigo.
+2 rajoy: [s] Tiene usted unos brazos que son dos. Pero parecen más.
+2 montero: [s] Es el piropo más raro que me han hecho. Dime otro.
+
+# rajoy+ayuso
+1 ayuso: [c] Mariano, contigo una caña dura tres horas. No sé si bebes o si meditas.
+1 rajoy: [n] La miro. Una caña hay que mirarla. Y a quien la sirve, también.
+1 ayuso: [s] Anda con el perro pastor. Qué calladito se lo tenía.
+2 rajoy: [s] Aquí no hay terraza. Y sin embargo estoy como en una terraza.
+2 ayuso: [s] Porque la terraza soy yo, Mariano. Te lo digo siempre.
+
+# montero+ayuso
+1 ayuso: [c] Montero, tú y yo, en un ring. Sin guantes y con público.
+1 montero: [c] Cuando quieras, Isabel. Te gano, te levanto y te invito a cenar. En ese orden.
+1 ayuso: [s] ...Eh. Que yo no he dicho que no.
+2 montero: [n] Aquí no caben dos egos y cuatro bíceps. Una de las dos tendrá que arrimarse.
+2 ayuso: [s] Pues me arrimo yo. Pero que conste que lo decido yo. Libremente.
